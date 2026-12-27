@@ -163,6 +163,12 @@ public final class Minion {
         this.needsSaving.set(true);
     }
 
+    public void withTool(ItemStack itemStack) {
+        this.minionData = this.minionData.withTool(itemStack);
+        this.needsSaving.set(true);
+        this.applySkin();
+    }
+
     public Location linkedChest() {
         return this.minionData.linkedChest();
     }
