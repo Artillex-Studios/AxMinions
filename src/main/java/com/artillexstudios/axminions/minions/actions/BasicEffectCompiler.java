@@ -70,7 +70,7 @@ public final class BasicEffectCompiler implements EffectCompiler {
                     List<Effect<Object, Object>> elseEffects = null;
                     List<MapConfigurationGetter> elseBranch = requirementConfig.getConfigurationList("else");
                     if (elseBranch != null) {
-                        elseEffects = this.compile(collector, null, elseBranch);
+                        elseEffects = this.compile(collector, parent, elseBranch);
                     }
 
                     Requirement requirement;
