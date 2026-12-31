@@ -7,7 +7,7 @@ plugins {
 }
 
 group = 'com.artillexstudios.axminions'
-version = '1.0.21'
+version = '1.0.22'
 
 repositories {
     mavenCentral()
@@ -153,7 +153,7 @@ allprojects {
 
     dependencies {
         compileOnly 'org.jetbrains.kotlin:kotlin-stdlib:2.3.21'
-        implementation("com.artillexstudios.axapi:axapi:2.2.0-DEV-NEW-VERSION-7:all")
+        implementation("com.artillexstudios.axapi:axapi:2.3.0-DEV-NEW-VERSION-22:all")
     }
 
     if (project.name != "api") {
